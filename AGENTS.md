@@ -107,8 +107,8 @@ run and report every failure at the end use `-fae`.
 - **Jackson** 2.17.2 — JSON serialisation with custom EList support
 - **OSGi Core / Cmpn / Annotation** 7.0.0 — service component model
 - **Apache Karaf** 4.4.7 — OSGi container for runtime deployment and Pax Exam
-- **Lombok** 1.18.34 — annotation processing (non-Tycho modules only)
-- **JUnit 5 (Jupiter)** 5.9.1, **Pax Exam** 4.13.5, **JaCoCo** 0.8.12, **SonarQube** (sonar-maven-plugin 3.9.1.2184)
+- **Lombok** 1.18.48 — annotation processing (non-Tycho modules only)
+- **JUnit 5 (Jupiter)** 5.9.1, **Pax Exam** 4.13.5, **JaCoCo** 0.8.16, **SonarQube** (sonar-maven-plugin 3.9.1.2184)
 - **Flatten Maven Plugin** 1.3.0 — resolves CI-friendly `${revision}` into the deployed POM
 - **Judo Zeta** validation framework (`annotations`, `common`, `validation-core`)
 
