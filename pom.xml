@@ -117,7 +117,7 @@
 		<jacoco.version>0.8.12</jacoco.version>
 
 		<!-- Zeta validation framework -->
-		<judo-zeta-version>1.0.0.20261228_161428_17f7c86b_develop</judo-zeta-version>
+		<judo-zeta-version>1.0.0.20261229_015119_b02a7b54_develop</judo-zeta-version>
 
 	</properties>
 
