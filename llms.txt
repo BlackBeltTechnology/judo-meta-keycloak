@@ -7,7 +7,7 @@ Key facts:
 - 6 Maven modules: core model, OSGi bundle, Eclipse feature/site, unit tests, integration tests
 - Ecore metamodel defining Keycloak realm configurations (realms, clients, users, credentials, attribute bindings)
 - EMF code generation via MWE2 workflows; Epsilon EVL for model validation; Jackson for JSON serialization
-- Deployable as Eclipse plugin (P2 update site) or standalone OSGi bundle (Apache Karaf 4.4.7)
+- Deployable as Eclipse plugin (P2 update site) or standalone OSGi bundle (Apache Karaf 4.5.1)
 - License: Eclipse Public License 2.0 (EPL-2.0)
 
 ## Docs
