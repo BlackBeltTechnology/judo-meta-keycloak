@@ -37,7 +37,7 @@ graph TD
 | `model` | `eclipse-plugin` (Tycho) | Ecore metamodel, EMF-generated code, hand-written runtime classes (validation, JSON export, Jackson mapping) |
 | `model-test` | `jar` | JUnit 5 unit tests for model utilities, validation, and export |
 | `osgi` | `bundle` (Felix) | Repackages model as standalone OSGi bundle with embedded Epsilon validation rules and a `BundleTracker` for automatic model discovery |
-| `osgi-itest` | `jar` | OSGi integration tests using Pax Exam on Apache Karaf 4.4.7 |
+| `osgi-itest` | `jar` | OSGi integration tests using Pax Exam on Apache Karaf 4.5.1 |
 | `feature` | `eclipse-feature` | Eclipse feature definition for IDE installation |
 | `site` | `eclipse-repository` | Eclipse P2 update site for "Install New Software" |
 
@@ -228,7 +228,7 @@ graph LR
         Epsilon["Epsilon Runtime 2.8"]
         Jackson["Jackson 2.17"]
         OSGi["OSGi Core 7.0"]
-        Karaf["Apache Karaf 4.4.7"]
+        Karaf["Apache Karaf 4.5.1"]
     end
     subgraph "judo-meta-keycloak"
         Model["model<br/><i>Metamodel + Runtime</i>"]
